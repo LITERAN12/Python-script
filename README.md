@@ -10,5 +10,5 @@ Python-скрипт для проверки качества учебных ко
 
 ## Запуск
 ```bash
-python script.py
+python validator.py
 ```
